@@ -1,5 +1,8 @@
 # FORM-20509: Non-Existence of Commuting Linear Differential Operators for Integral-Difference Operators $K\sb \varphi$
 
+[![unsolved-science PR #4886](https://img.shields.io/badge/unsolved--science-PR%20%234886-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4886)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](IntegralDifferenceNoCommutingDiffOp.lean)
+
 ## Overview
 
 This directory contains a complete, machine-checked negative resolution of the **commuting differential operator open problem** posed in:
