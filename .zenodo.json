@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20509: Non-Existence of Commuting Linear Differential Operators for Integral-Difference Operators $K\\sb \\varphi$",
+  "description": "Lean 4 (v4.36.0) resolution of Melnikov (DDNS 2004) Section 5: nonexistence of nontrivial commuting finite-order linear differential operators for non-constant density + Legendre sharpness",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
